@@ -1,0 +1,167 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2.5rem;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.03);
+  position: relative;
+  z-index: 10;
+  border-radius: 0 0 18px 18px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo Styling */
+.navbar-logo {
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: #1976d2;
+  letter-spacing: 2px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Navigation Links */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+/* Navigation buttons */
+.nav-btn {
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  font-size: 1.0rem;
+  color: #23272f;
+  cursor: pointer;
+  transition: color 0.18s ease-in-out;
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+}
+
+.nav-btn:hover,
+.nav-btn:focus {
+  outline: none;
+  color: #1976d2;
+  background-color: rgba(25, 118, 210, 0.1);
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.3);
+}
+
+/* Cart & Profile icon buttons */
+.nav-btn-icon {
+  padding: 0.3rem 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn-icon svg {
+  display: block;
+  font-size: 1.22rem;
+  color: #23272f;
+  transition: color 0.18s ease-in-out;
+}
+
+.nav-btn-icon:hover,
+.nav-btn-icon:focus {
+  color: #1976d2;
+  background-color: rgba(25, 118, 210, 0.1);
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.3);
+  outline: none;
+}
+
+/* Container for search and logout placed to the right */
+.navbar-search-logout {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 1.5rem;
+  flex-wrap: nowrap;
+  min-width: 280px;
+}
+
+/* Search bar styles */
+.navbar-search {
+  display: flex;
+  align-items: center;
+  background: #f0f1f3;
+  border-radius: 24px;
+  padding: 0 10px;
+  max-width: 300px;
+  width: 100%;
+}
+
+.navbar-search input {
+  border: none;
+  background: transparent;
+  padding: 0.6rem 0.8rem;
+  font-size: 1.08rem;
+  outline: none;
+  width: 100%;
+  color: #333;
+}
+
+.navbar-search button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #1976d2;
+  padding: 7px 9px;
+  border-radius: 4px;
+  transition: background 0.13s ease;
+}
+
+.navbar-search button:hover,
+.navbar-search button:focus {
+  background: #e3e8f4;
+  outline: none;
+}
+
+/* Log Out button styling */
+.nav-logout-btn {
+  background-color: #e53e3e; /* red */
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.nav-logout-btn:hover,
+.nav-logout-btn:focus {
+  background-color: #9b2c2c;
+  outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 1.5rem;
+  }
+  .navbar-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+    margin: 0.7rem 0 0 0;
+  }
+  .navbar-search-logout {
+    margin-left: 0;
+    margin-top: 0.7rem;
+    justify-content: center;
+  }
+  .navbar-logo {
+    font-size: 1.6rem;
+  }
+}

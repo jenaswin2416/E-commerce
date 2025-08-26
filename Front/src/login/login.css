@@ -1,0 +1,115 @@
+.login-bg {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(
+      rgba(34, 34, 34, 0.75),
+      rgba(34, 34, 34, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  max-width: 350px;
+  width: 100%;
+  box-shadow: 0 8px 36px rgba(0,0,0,0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-card h2 {
+  margin-bottom: 1.5rem;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  width: 100%;
+  margin-bottom: 1.2rem;
+}
+
+.input-group label {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  background: #fafafa;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 0.7rem;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #0056b3;
+}
+
+.login-extra {
+  margin-top: 1rem;
+  width: 100%;
+  text-align: right;
+}
+
+.login-extra a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.login-extra a:hover {
+  text-decoration: underline;
+}
+.register-link {
+  margin-top: 1.2rem;
+  text-align: center;
+  color: #555;
+  font-size: 0.98rem;
+}
+
+.register-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 4px;
+  transition: color 0.2s;
+}
+
+.register-link a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}

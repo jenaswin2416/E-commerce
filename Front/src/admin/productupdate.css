@@ -1,0 +1,73 @@
+.update-form {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 26px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.update-form h2 {
+  margin-bottom: 24px;
+  color: #1f2937;
+  text-align: center;
+}
+
+.update-form label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.update-form input,
+.update-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  font-family: inherit;
+}
+
+.update-form input:focus,
+.update-form textarea:focus {
+  border-color: #3b82f6;
+}
+
+.update-form textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.image-preview {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.current-product-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.15);
+}
+
+.btn-submit {
+  background-color: #3b82f6;
+  border: none;
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.btn-submit:hover {
+  background-color: #2563eb;
+}

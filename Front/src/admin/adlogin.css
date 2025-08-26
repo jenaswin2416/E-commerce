@@ -1,0 +1,85 @@
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F4F8FB;
+}
+
+.login-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.09);
+  min-width: 330px;
+  max-width: 360px;
+}
+
+.login-card h2 {
+  margin-bottom: 1.4rem;
+  font-weight: 700;
+  color: #324275;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 0.45rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #415489;
+}
+
+.input-group input {
+  padding: 0.68rem 0.95rem;
+  border: 1px solid #b9bedc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  background: #f7f9fc;
+}
+
+.input-group input:focus {
+  border-color: #596dcc;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.68rem 0;
+  background: #596dcc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.3rem;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #364b97;
+}
+
+.login-extra, .register-link {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.96rem;
+  color: #586184;
+}
+
+.login-extra a, .register-link a {
+  color: #596dcc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-extra a:hover, .register-link a:hover {
+  text-decoration: underline;
+}

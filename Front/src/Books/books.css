@@ -1,0 +1,108 @@
+.books-bg {
+  background: linear-gradient(
+      120deg,
+      rgba(23, 67, 112, 0.15) 0%,
+      rgba(26, 34, 45, 0.35) 100%
+    ),
+    #f5f7fa;
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  padding: 100px 0 50px; 
+  box-sizing: border-box;
+}
+
+.electronics-content {
+  max-width: 1140px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.electronics-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  margin-bottom: 1.75rem;
+  color: #212946;
+  text-shadow: 0 2px 12px rgba(25, 32, 74, 0.08);
+}
+
+.search-info {
+  font-size: 1.1rem;
+  color: #1976d2;
+  margin-bottom: 1.5rem;
+}
+
+.electronics-grid {
+  display: grid;
+  gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding-bottom: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(26, 45, 74, 0.08);
+  border-radius: 14px;
+  padding: 1.4rem 1.1rem 1.9rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  outline: none;
+}
+
+.product-card:hover,
+.product-card:focus {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 8px 36px rgba(25, 118, 210, 0.21);
+  outline: none;
+}
+
+.product-card img {
+  width: 160px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  user-select: none;
+}
+
+.product-card h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1a2958;
+  user-select: text;
+}
+
+.price {
+  color: #1976d2;
+  font-weight: 600;
+  font-size: 1.15rem;
+  user-select: text;
+}
+
+.no-results {
+  font-size: 1.2rem;
+  color: #666;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .electronics-title {
+    font-size: 2rem;
+  }
+  .search-info {
+    font-size: 1rem;
+  }
+  .electronics-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+  .product-card img {
+    width: 130px;
+    height: 100px;
+  }
+}

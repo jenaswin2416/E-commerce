@@ -1,0 +1,38 @@
+.add-prod-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #222;
+}
+.add-prod-form {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(40,40,40,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 350px;
+}
+.add-prod-form input,
+.add-prod-form textarea {
+  padding: 0.7rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.add-prod-form button {
+  padding: 0.8rem;
+  border: none;
+  background: #0b78e3;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.status {
+  color: green;
+  font-size: 0.98rem;
+  margin-top: 0.7rem;
+}

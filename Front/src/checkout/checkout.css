@@ -1,0 +1,72 @@
+.checkout-container {
+  max-width: 550px;
+  margin: 44px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.07);
+  padding: 34px 38px 28px 38px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.checkout-products {
+  margin-bottom: 22px;
+}
+
+.checkout-product {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  margin-bottom: 7px;
+}
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e4e7e8;
+}
+
+.checkout-payment {
+  margin-bottom: 18px;
+}
+
+.payment-select {
+  padding: 7px 18px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #dbdbdb;
+  margin-left: 14px;
+}
+
+.checkout-confirm-btn {
+  background: #2ecc40;
+  color: #fff;
+  padding: 13px 34px;
+  font-size: 1.08rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.16s;
+  margin-top: 14px;
+  box-shadow: 0 1px 10px rgba(46,204,64,0.07);
+}
+.checkout-confirm-btn:disabled {
+  background: #a5d6b2;
+  cursor: not-allowed;
+}
+.checkout-success {
+  margin-top: 10px;
+  color: #298837;
+  font-weight: 600;
+  text-align: center;
+}
+.checkout-error {
+  margin-top: 10px;
+  color: #d25767;
+  font-weight: 600;
+  text-align: center;
+}
